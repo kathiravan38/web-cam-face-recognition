@@ -1,0 +1,19 @@
+# Private: never share face photos or saved data
+face-demo-photos/
+*.db
+*.db-journal
+errors.log
+test-results.jsonl
+settings.json
+*.jpg
+*.jpeg
+
+# Downloaded with: python -m facedemo.get_models
+models/
+
+.venv/
+__pycache__/
+.pytest_cache/
+~$*
+*.tmp
+.env
